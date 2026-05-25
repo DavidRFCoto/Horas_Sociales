@@ -1,0 +1,29 @@
+/* Colores oficiales del Club San Roque */
+body {
+    background-color: #f0f2f5;
+}
+
+.card-registro {
+    margin-top: 50px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.header-club {
+    background: #2e7d32; /* Verde Club */
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.btn-guardar {
+    background-color: #2e7d32;
+    transition: background 0.3s;
+}
+
+.btn-guardar:hover {
+    background-color: #1b5e20;
+    color: white;
+}
